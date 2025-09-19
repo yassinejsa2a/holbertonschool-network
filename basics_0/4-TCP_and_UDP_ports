@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# This script will show you the TCP and UDP ports that are currently in use on your system.
+
+netstat -lp
